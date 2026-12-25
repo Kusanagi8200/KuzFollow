@@ -1,4 +1,4 @@
-# <kbd>KUZFOLLOW</kbd>
+#### **`KUZFOLLOW`**
 
 ![STATUS](https://img.shields.io/badge/STATUS-ACTIVE-64D8E8?style=flat-square&labelColor=555555)
 ![DEPLOYMENT](https://img.shields.io/badge/DEPLOYMENT-LOCAL%20%7C%20SELF--HOSTED-79B8FF?style=flat-square&labelColor=555555)
@@ -22,7 +22,10 @@ The terminal application and its tests are written entirely in Bash. The
 existing web application uses PHP, HTML, CSS, and a small inline JavaScript
 section.
 
-## <kbd>SHARED FEATURES</kbd>
+
+---
+
+#### **`SHARED FEATURES`**
 
 - Paginated retrieval of followers and followed accounts.
 - Detection of non-mutual connections.
@@ -30,7 +33,10 @@ section.
 - Display of public repositories and recent public activity.
 - GitHub token configuration outside the repository.
 
-## <kbd>BASH TERMINAL VERSION</kbd>
+
+---
+
+#### **`BASH TERMINAL VERSION`**
 
 The menu retains the following UX and safety improvements -->
 
@@ -43,7 +49,10 @@ The menu retains the following UX and safety improvements -->
 - report-only behavior when input or output is not a terminal
 - color disabling with `NO_COLOR=1`, `TERM=dumb`, or redirected output.
 
-### <kbd>REQUIREMENTS</kbd>
+
+---
+
+#### **`REQUIREMENTS`**
 
 - Bash 4 or newer
 - `curl`
@@ -52,7 +61,10 @@ The menu retains the following UX and safety improvements -->
 
 On macOS, install a recent Bash release instead of using the system Bash 3.
 
-### <kbd>INSTALLATION AND USAGE</kbd>
+
+---
+
+#### **`INSTALLATION AND USAGE`**
 
 ```bash
 git clone https://github.com/Kusanagi8200/KuzFollow.git
@@ -88,9 +100,15 @@ Run the script again after a batch action to refresh the statistics. Action
 requests have a one-second delay. The script does not retry automatically after
 an API limit or network error.
 
-## <kbd>PHP WEB VERSION</kbd>
 
-### <kbd>FEATURES</kbd>
+---
+
+#### **`PHP WEB VERSION`**
+
+
+---
+
+#### **`FEATURES`**
 
 The web dashboard provides -->
 
@@ -116,7 +134,10 @@ The web version is independent of the Bash script. It uses
 `src/GitHubClient.php` to call the GitHub API. Runtime follower history is stored outside the repository in
 `/var/lib/kuzfollow/followers_history.json` so dashboard activity never dirties the Git working tree. The latest dashboard API snapshot is stored in `/var/lib/kuzfollow/snapshot.json`.
 
-### <kbd>REQUIREMENTS</kbd>
+
+---
+
+#### **`REQUIREMENTS`**
 
 - PHP 7.4 or newer
 - PHP cURL extension
@@ -129,7 +150,10 @@ The web version is independent of the Bash script. It uses
 The web document root must point to `public/`. Under Apache,
 `public/.htaccess` routes requests to `public/index.php`.
 
-### <kbd>CONFIGURATION</kbd>
+
+---
+
+#### **`CONFIGURATION`**
 
 The PHP application reads its configuration from
 `/etc/kuzfollow/config.php`. Keep this file outside the repository and outside
@@ -165,7 +189,10 @@ php -S 127.0.0.1:8080 -t public
 Then open `http://127.0.0.1:8080/`. The absolute configuration file at
 `/etc/kuzfollow/config.php` must already exist.
 
-### <kbd>HISTORY AND CHART</kbd>
+
+---
+
+#### **`HISTORY AND CHART`**
 
 The dashboard does not query GitHub on page load. Clicking `SCAN GITHUB / UPDATE DATA` explicitly refreshes `/var/lib/kuzfollow/snapshot.json`, updates `/var/lib/kuzfollow/followers_history.json`, adds at most one history point per day, and retains the most recent 180 history points. Both runtime files are intentionally outside the Git repository.
 
@@ -178,16 +205,25 @@ php public/seed_history.php
 
 Run this command only when you intentionally want to reset the history file.
 
-### <kbd>INTERFACE PROTECTION</kbd>
+
+---
+
+#### **`INTERFACE PROTECTION`**
 
 The PHP interface can modify GitHub relationships and does not include its own
 login system. Place it behind web server or reverse proxy authentication and
 restrict access to authorized users. Use `DRY-RUN` to review targets before a
 real action.
 
-## <kbd>TESTS</kbd>
 
-### <kbd>BASH</kbd>
+---
+
+#### **`TESTS`**
+
+
+---
+
+#### **`BASH`**
 
 The offline test suite intercepts every HTTP request. It does not follow or
 unfollow any real account.
@@ -202,7 +238,10 @@ The suite covers pagination, API errors, non-interactive reports, terminal
 widths, colors, menu navigation, cancellation, confirmation, and end-of-input
 behavior.
 
-### <kbd>PHP</kbd>
+
+---
+
+#### **`PHP`**
 
 Check the syntax of the PHP files -->
 
@@ -216,7 +255,10 @@ php -l src/GitHubClient.php
 Functional PHP testing requires a valid configuration file, network access to
 the GitHub API, and a writable `/var/lib/kuzfollow/followers_history.json` runtime file.
 
-## <kbd>REPOSITORY STRUCTURE</kbd>
+
+---
+
+#### **`REPOSITORY STRUCTURE`**
 
 ```text
 KuzFollow.sh                 Bash terminal application
@@ -235,7 +277,7 @@ and data files.
 
 ---
 
-#### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
+##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
 
 ---
 
