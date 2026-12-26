@@ -25,6 +25,15 @@ section.
 
 ---
 
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>SHARED FEATURES</code></strong></summary>
+
+---
+
 #### **`SHARED FEATURES`**
 
 - Paginated retrieval of followers and followed accounts.
@@ -33,6 +42,11 @@ section.
 - Display of public repositories and recent public activity.
 - GitHub token configuration outside the repository.
 
+
+</details>
+
+<details>
+<summary><strong><code>BASH TERMINAL VERSION</code></strong></summary>
 
 ---
 
@@ -61,6 +75,11 @@ The menu retains the following UX and safety improvements -->
 
 On macOS, install a recent Bash release instead of using the system Bash 3.
 
+
+</details>
+
+<details>
+<summary><strong><code>INSTALLATION AND USAGE</code></strong></summary>
 
 ---
 
@@ -100,6 +119,11 @@ Run the script again after a batch action to refresh the statistics. Action
 requests have a one-second delay. The script does not retry automatically after
 an API limit or network error.
 
+
+</details>
+
+<details>
+<summary><strong><code>PHP WEB VERSION</code></strong></summary>
 
 ---
 
@@ -151,6 +175,11 @@ The web document root must point to `public/`. Under Apache,
 `public/.htaccess` routes requests to `public/index.php`.
 
 
+</details>
+
+<details>
+<summary><strong><code>CONFIGURATION</code></strong></summary>
+
 ---
 
 #### **`CONFIGURATION`**
@@ -190,6 +219,11 @@ Then open `http://127.0.0.1:8080/`. The absolute configuration file at
 `/etc/kuzfollow/config.php` must already exist.
 
 
+</details>
+
+<details>
+<summary><strong><code>HISTORY AND CHART</code></strong></summary>
+
 ---
 
 #### **`HISTORY AND CHART`**
@@ -206,6 +240,11 @@ php public/seed_history.php
 Run this command only when you intentionally want to reset the history file.
 
 
+</details>
+
+<details>
+<summary><strong><code>INTERFACE PROTECTION</code></strong></summary>
+
 ---
 
 #### **`INTERFACE PROTECTION`**
@@ -215,6 +254,11 @@ login system. Place it behind web server or reverse proxy authentication and
 restrict access to authorized users. Use `DRY-RUN` to review targets before a
 real action.
 
+
+</details>
+
+<details>
+<summary><strong><code>TESTS</code></strong></summary>
 
 ---
 
@@ -256,6 +300,11 @@ Functional PHP testing requires a valid configuration file, network access to
 the GitHub API, and a writable `/var/lib/kuzfollow/followers_history.json` runtime file.
 
 
+</details>
+
+<details>
+<summary><strong><code>REPOSITORY STRUCTURE</code></strong></summary>
+
 ---
 
 #### **`REPOSITORY STRUCTURE`**
@@ -274,6 +323,8 @@ src/GitHubClient.php         PHP GitHub API client
 
 The `.bk` files in the repository are historical copies of selected PHP, CSS,
 and data files.
+
+</details>
 
 ---
 
