@@ -342,7 +342,7 @@ sort($theyDontFollowYou);
 
   <footer class="site-footer site-footer--dynamic" aria-label="KUZ Network footer">
     <div class="site-footer__inner">
-      <p class="site-footer__text">THE KUZ NETWORK - @2026 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK / KUZFOLLOW</p>
+      <p class="site-footer__text">THE KUZ NETWORK - @2027 / BUILD LOCAL / KEEP CONTROL / OWN THE STACK / KUZFOLLOW</p>
     </div>
   </footer>
 </div>
